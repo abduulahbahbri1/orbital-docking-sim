@@ -6,3 +6,6 @@ state_machine.py: Deterministic MissionState enum (IDLE, APPROACH, DOCKING, SEPA
 sim.py: StepLog and run_simulation() orchestrating closed-loop guidance, physics stepping, telemetry logging, and abort latching.
 Safety & Verification
 Enforces communication-loss aborts during active maneuvers, fuel-depletion latches, docking speed/fuel gates, and separation power interlocks.
+
+Disclaimer
+Educational Tier-1 simulation prototype for architectural review; not intended for flight hardware or real-world orbital operations.
